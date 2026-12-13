@@ -1,0 +1,6 @@
+{
+  "_comentario": "Agrega aquí los LIDs o JIDs de usuarios que el bot debe IGNORAR completamente.",
+  "_formato": "Ejemplos: '123456789012345@lid'  o  '5712345678@s.whatsapp.net'",
+  "usuarios": [
+  ]
+}

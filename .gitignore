@@ -1,0 +1,87 @@
+# Dependencias y cachés de paquetes
+node_modules/
+.npm/
+.cache/
+.pnpm-store/
+package-lock.json~
+
+# Sesiones de WhatsApp (¡NUNCA SUBIR!)
+Sessions/
+JadiBots/
+creds.json
+auth_info_baileys/
+
+# Bases de datos locales, estados dinámicos y respaldos personales
+src/database/database.sqlite
+src/database/database.sqlite.bak
+src/database/database.sqlite.golden
+src/database/database.sqlite.tmp*
+src/database/*.BACKUP-*
+src/database/*.backup-*
+src/database/*.import-report.json
+src/database/database.json
+src/database/backups/
+src/database/corrupted/
+jkanime_auto_db.json
+tioanime_emision_db.json
+mal-scraper-state.json
+banned-groups.json
+autoreact-channels.json
+
+# Carpetas temporales y logs
+tmp/
+tmp-media/
+temp/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Credenciales, llaves privadas y variables de entorno
+.env
+.env.*
+!.env.example
+drive-credentials.json
+vertex-key.json
+token.json
+credentials.json
+
+# Archivos multimedia, respaldos y compilados locales
+*.mp3
+*.mp4
+*.webp
+*.pdf
+*.b64
+*.tar
+*.tar.gz
+*.zip
+*.bak
+
+# Archivos temporales / pruebas locales de desarrollo
+/chunk*.txt
+/h1.txt
+/h2.txt
+/h3.txt
+/part*.txt
+/t1.txt
+/t2.txt
+/sqlite_b64.txt
+/initialData.json
+/out.json
+/temp_backup.js
+/compare_send.mjs
+/migrate-to-lid.js
+/config-storage.js
+/handler.min.js
+/test_*
+/lib/test_*
+/src/Si.js
+/plugins/GEMINI.md
+/plugins/**/prompts_*.txt
+/src/database/prompts_*.txt
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

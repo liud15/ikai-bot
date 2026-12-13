@@ -1,0 +1,1202 @@
+[
+    {
+        "id": 1,
+        "bioma": "Bosques y Flora",
+        "nombre": "🌳 Bosque de las Hadas",
+        "descripcion": "un bosque vibrante donde el polen brilla en la oscuridad",
+        "foto": "https://files.evogb.win/r9pqun.jpg",
+        "mensajes": {
+            "exito": "Limpiaste la maleza del Bosque de las Hadas descubriendo tesoros naturales intactos y robando el néctar dorado.",
+            "derrota_menor": "Unas enredaderas púrpuras te atraparon y robaron tu vida, pero escapaste adolorido cortando sus raíces.",
+            "emboscada": "¡Una horda de fey corruptos asaltó tu campamento en el claro principal! Huiste ensangrentado y perdiste todo tu equipo."
+        }
+    },
+    {
+        "id": 2,
+        "bioma": "Bosques y Flora",
+        "nombre": "🌿 Arboleda de los Ents Dormidos",
+        "descripcion": "un antiguo sendero rodeado de árboles con rostros melancólicos",
+        "foto": "https://files.evogb.win/4IOBxf.jpg",
+        "mensajes": {
+            "exito": "Esquivaste las raíces vigilantes y saqueaste las ofrendas secretas sagradas de los Ents majestuosos.",
+            "derrota_menor": "Un Guardián de Madera despertó enojado y te golpeó con su rama; apenas saliste de la Arboleda arrastrándote.",
+            "emboscada": "¡El bosque entero despertó y sus pesadas raíces rompieron tus extremidades! Caíste inconsciente entre la hojarasca."
+        }
+    },
+    {
+        "id": 3,
+        "bioma": "Bosques y Flora",
+        "nombre": "🔮 Selva de Cristal Espina",
+        "descripcion": "una selva letal donde las hojas cortan como vidrio",
+        "foto": "https://files.evogb.win/tJr56J.jpg",
+        "mensajes": {
+            "exito": "Evadidas las zarzas translúcidas de cristal, obtuviste los preciosos diamantes vegetales sanos y salvos.",
+            "derrota_menor": "Te cortaste decenas de veces el rostro con el filo orgánico de cristal y huiste ensangrentado salvando unas piedras.",
+            "emboscada": "¡Una tormenta de astillas de cristal reventó donde estabas! Todo tu cuerpo fue acribillado y caíste gravemente herido."
+        }
+    },
+    {
+        "id": 4,
+        "bioma": "Bosques y Flora",
+        "nombre": "🌺 Jardín de la Diosa Olvidada",
+        "descripcion": "ruinas circulares repletas de flores que nunca marchitan",
+        "foto": "https://files.evogb.win/0QU81l.jpg",
+        "mensajes": {
+            "exito": "Rendiste homenaje sagrado y el Jardín bendijo tu causa con pétalos curativos convertidos en tesoro ancestral.",
+            "derrota_menor": "Los pétalos te indujeron fiebre alta mientras saqueabas la estatua divina, dejándote moribundo pero con ganancias.",
+            "emboscada": "¡El espíritu de la Diosa Olvidada desató su cólera, su luz te pulverizó temporalmente purgándote de la existencia!"
+        }
+    },
+    {
+        "id": 5,
+        "bioma": "Bosques y Flora",
+        "nombre": "🌸 Valle de los Cerezos Eternos",
+        "descripcion": "un valle donde siempre es primavera y caen pétalos de sakura",
+        "foto": "https://files.evogb.win/ugjOE3.jpg",
+        "mensajes": {
+            "exito": "Dominaste a los samuráis caídos que protegían las santas flores y tomaste sus reliquias imperiales.",
+            "derrota_menor": "La lluvia de navajas sakura lastimó profundamente tus manos, pero encontraste oro forjado caído en el valle.",
+            "emboscada": "¡Decenas de espectros guerreros surgieron de los árboles, atravesando tu vientre con su magia sin misericordia!"
+        }
+    },
+    {
+        "id": 6,
+        "bioma": "Acuáticos y Abisales",
+        "nombre": "🌊 Lago de la Luna Reflejada",
+        "descripcion": "un lago tan cristalino que el cielo y el agua parecen uno solo",
+        "foto": "https://files.evogb.win/4YDDMQ.jpg",
+        "mensajes": {
+            "exito": "Buceaste perfecto hasta el fondo ignorando a los hipnotizadores y trajiste las joyas celestiales intactas.",
+            "derrota_menor": "Casi te ahogas en la falsa profundidad del Lago; subiste tosiendo agua mágica, con un botín pírrico.",
+            "emboscada": "¡El monstruo del vacío lacustre se elevó enrollando todo tu cuerpo en la locura aplastándote al unísono!"
+        }
+    },
+    {
+        "id": 7,
+        "bioma": "Acuáticos y Abisales",
+        "nombre": "🐙 Abismo de Coral Negro",
+        "descripcion": "una trinchera submarina iluminada por medusas bioluminiscentes",
+        "foto": "https://files.evogb.win/Rmie9V.jpg",
+        "mensajes": {
+            "exito": "Esquivaste venenos bioluminiscentes letales y pescaste la perlas de cristal abisal en lo oscuro.",
+            "derrota_menor": "La picadura venenosa de una medusa te paralizó temporalmente; escapaste de arrastre perdiendo tesoros.",
+            "emboscada": "¡Tiburones ciegos gigantes detectaron tu intrusión! Fuerzas invisibles arrancaron tu carne bajo las olas."
+        }
+    },
+    {
+        "id": 8,
+        "bioma": "Acuáticos y Abisales",
+        "nombre": "⚓ Costa de los Naufragios Fantasma",
+        "descripcion": "una espesa neblina cubre cientos de barcos antiguos",
+        "foto": "https://files.evogb.win/enbsWr.jpg",
+        "mensajes": {
+            "exito": "Invocaste un viento sagrado espantando almas en desgracia para saquear todos los tesoros perdidos pirata.",
+            "derrota_menor": "A un marino espectral le dolió su tajo helado en tu hombro, robando valiosa vida por unos cuantos de cobre.",
+            "emboscada": "¡Fuiste amarrado a un ancla maldita mientras toneladas de presión te sumergían directo en un final negro!"
+        }
+    },
+    {
+        "id": 9,
+        "bioma": "Acuáticos y Abisales",
+        "nombre": "🐉 Cascadas del Dragón de Agua",
+        "descripcion": "monumentales caídas de agua que desafían la gravedad",
+        "foto": "https://files.evogb.win/gwo8dR.jpg",
+        "mensajes": {
+            "exito": "Saltaste libre entre rocas perfectas sorteando los tsunamis locales descubriendo la guarida draconiana vacía.",
+            "derrota_menor": "Te resbalaste perdiendo el agarre hacia una estalactita. Golpeaste fuerte la cabeza reteniendo oro de milagro.",
+            "emboscada": "¡El gran ser marino dueño del torrente acuático aplastó tu humanidad desarmada en caída vertical total!"
+        }
+    },
+    {
+        "id": 10,
+        "bioma": "Acuáticos y Abisales",
+        "nombre": "🍃 Pantano de los Lamentos",
+        "descripcion": "aguas turbias donde sombras misteriosas acechan bajo el lodo",
+        "foto": "https://files.evogb.win/ugdFhl.jpg",
+        "mensajes": {
+            "exito": "Lograste recolectar hierbas oscuras evadiendo a los acechadores camuflados vendiéndolas a gran costo extraído.",
+            "derrota_menor": "Enfermaste fatal por la miasma local pantanoso sufriendo horribles calambres gástricos mientras juntabas tu botín.",
+            "emboscada": "¡Tu bota se hundió y decenas de cadáveres pálidos ahogados surgieron hundiéndote en su dolorida fosa!"
+        }
+    },
+    {
+        "id": 11,
+        "bioma": "Montañosos y Aéreos",
+        "nombre": "⛰️ Picos Rompecielos",
+        "descripcion": "montañas tan altas que rasgan las nubes en dos",
+        "foto": "https://files.evogb.win/8jK8a7.jpg",
+        "mensajes": {
+            "exito": "Te balanceaste por sus bordes escarpados llegando al pico imbatido recuperando gemas estelares a salvo.",
+            "derrota_menor": "La falta de oxígeno nubló tus sentidos. Caíste metros herido leve en la cabeza, pero pescaste algo de valor en la roca.",
+            "emboscada": "¡Un trol empujó el pico exacto causando una avalancha rocosa inmensa; huesos rotos fue poco para describir la derrota!"
+        }
+    },
+    {
+        "id": 12,
+        "bioma": "Montañosos y Aéreos",
+        "nombre": "☁️ Archipiélago Flotante de Aethel",
+        "descripcion": "islas de tierra y hierba que levitan en el cielo abierto",
+        "foto": "https://files.evogb.win/Un2cWn.jpg",
+        "mensajes": {
+            "exito": "Planeaste de nube en isla derrotando guardias solares en su base central asegurando los tesoros gravimétricos.",
+            "derrota_menor": "Una fuerte corriente descendente te hizo caer en el lodo celestial golpeándote torpe todo el pecho con pérdida mínima de botín.",
+            "emboscada": "¡Te percataste de una emboscada aviar gigante a último minuto! El impacto fue mortal lanzándote grave sin piedad al vacío."
+        }
+    },
+    {
+        "id": 13,
+        "bioma": "Montañosos y Aéreos",
+        "nombre": "☄️ Cráter del Meteorito Arcano",
+        "descripcion": "una enorme grieta brillante que exhala energía púrpura",
+        "foto": "https://files.evogb.win/GuBBzh.jpg",
+        "mensajes": {
+            "exito": "La irradiación letal fortaleció tu defensa y recolectaste el núcleo radioactivo mágico puro de un tajo absoluto.",
+            "derrota_menor": "La zona tóxica generó mutaciones ardorosas en tu cuerpo robando salud; por inercia te aferraste al meteoro ganando menos de lo soñado.",
+            "emboscada": "¡Anomalías espacio-temporales del meteorito provocaron que una bestia elemental oscura te quemara vivo por el poder puro!"
+        }
+    },
+    {
+        "id": 14,
+        "bioma": "Montañosos y Aéreos",
+        "nombre": "⚡ Nido del Pájaro del Trueno",
+        "descripcion": "cúspide rústica constantemente golpeada por relámpagos",
+        "foto": "https://files.evogb.win/cKoHy1.jpg",
+        "mensajes": {
+            "exito": "Sincronizaste tus cruces limpios perdiendo a las guardianas entre ecos eléctricos masivos saqueando el gran nido entero intacto.",
+            "derrota_menor": "Un relámpago colosal estático afectó un choque quemando tu flanco derecho mientras llenaste tu mochila entre gritos dolorosos.",
+            "emboscada": "¡Tres Pajaros del Trueno en ira absoluta te reventaron descargas continuas de trillones de voltios casi carbonizando la esencia vital!"
+        }
+    },
+    {
+        "id": 15,
+        "bioma": "Montañosos y Aéreos",
+        "nombre": "🧊 Cordillera de Escarcha Eterna",
+        "descripcion": "glaciares masivos que parecen colmillos de hielo",
+        "foto": "https://files.evogb.win/F32iYm.jpg",
+        "mensajes": {
+            "exito": "Atravesaste la gélida barrera natural descubriendo el lago sub-cero repleto de diamantes limpios libres de la nieve asfixiante.",
+            "derrota_menor": "Fuiste engañado por la nieve que bloqueó tus dedos rompiendo piel de hielo mientras forzadamente tomaste plata antigua de la caverna.",
+            "emboscada": "¡Golems helados furiosos fracturaron enteramente el glaciar mismo dejando caer la montaña infinita sobre todo tu cráneo y espalda!"
+        }
+    },
+    {
+        "id": 16,
+        "bioma": "Desérticos y Yermos",
+        "nombre": "💀 Desierto de las Cenizas Blancas",
+        "descripcion": "un mar de arena blanca donde nunca sopla el viento",
+        "foto": "https://files.evogb.win/WBeScH.jpg",
+        "mensajes": {
+            "exito": "Encontraste una estela arcana prístina oculta dentro de las dunas fantasmales tomando su ofrenda inmaculada de oro.",
+            "derrota_menor": "El silencio absoluto comenzó a matarte por dentro; lograste apenas recoger chatarra sagrada pero un mareo horrible afectó tu cordura profundamente.",
+            "emboscada": "¡Horrores calcificados en el subsuelo agarraron desde la tierra hirviente destrozando huesos con garras esqueléticas masivas!"
+        }
+    },
+    {
+        "id": 17,
+        "bioma": "Desérticos y Yermos",
+        "nombre": "🦴 Cañón de Huesos de Dragón",
+        "descripcion": "desfiladero formado por el esqueleto petrificado de un leviatán",
+        "foto": "https://files.evogb.win/kOoR3K.jpg",
+        "mensajes": {
+            "exito": "Escalaste hasta el mismísimo cráneo dracónico y lograste minar los dientes de joya valiosa engañando a las arañas de hueso.",
+            "derrota_menor": "Punzantes púas de hueso te atravesaron la pantorrilla, dolió a rabiar, pudiste recoger menos joyas de lo esperado entre la sangre y costillas.",
+            "emboscada": "¡Una maldición levantó espectros del leviatán resecando tu propia agua interna como castigo al perturbar tierra de reyes caídos!"
+        }
+    },
+    {
+        "id": 18,
+        "bioma": "Desérticos y Yermos",
+        "nombre": "🏜️ Mar de Dunas Carmesí",
+        "descripcion": "un desierto abrasador cuya arena parece sangre bajo el sol",
+        "foto": "https://files.evogb.win/hEew6k.jpg",
+        "mensajes": {
+            "exito": "Aprovechaste la falta de Sol y encontraste los templos beduinos de las dunas rojas recolectando las sedas impagables sin ser notado.",
+            "derrota_menor": "En la exploración las dunas hirvientes desgastaron tu cuerpo horrendo pero tus manos aún rasgaron reliquias doradas con cortes brutales y quemaduras.",
+            "emboscada": "¡Un pavoroso demonio rojo de seis extremidades trituró absolutamente el cuerpo de explorador con ira caníbal por profanar terreno desolado de reyes!"
+        }
+    },
+    {
+        "id": 19,
+        "bioma": "Desérticos y Yermos",
+        "nombre": "💧 Oasis de los Espejismos",
+        "descripcion": "un resguardo de agua mágica que vuelve locos a los viajeros",
+        "foto": "https://files.evogb.win/mIsN48.jpg",
+        "mensajes": {
+            "exito": "Usando protecciones místicas purificaste las ninfas locales obteniendo aguas milenarias cotizadas al mayor precio del comercio.",
+            "derrota_menor": "Caíste victima a las visiones aterradoras paralizado de dolor ciego llevándote oro pero dañando permanentemente pedazos puros de la cordura misma.",
+            "emboscada": "¡Los tentáculos de espejismo que no eran espejismo realmente desgarraron veneno en tu cuello inmovilizando brutal antes de dejar tu alma robada sin dudarlo!"
+        }
+    },
+    {
+        "id": 20,
+        "bioma": "Desérticos y Yermos",
+        "nombre": "⚔️ Páramo de Acero",
+        "descripcion": "un yermo lleno de espadas oxidadas de una guerra olvidada",
+        "foto": "https://files.evogb.win/augxrh.jpg",
+        "mensajes": {
+            "exito": "Soporte de acero, ganancia de acero. Lograste sacar la espada intacta mítica resguardando ganancias supremas frente al óxido en control total del terreno.",
+            "derrota_menor": "Fuiste acuchillado miserable por fantasmas caballeros armados de hierro malgastado pero saliste huyendo cojeante cargan pesadas recompensas del terreno sangriento.",
+            "emboscada": "¡Una formación imbatible de milicia zombi atravesó tu pobre resistencia convirtiéndote solo en un alfiler lleno de puñaladas sangrantes entre la ruina del bosque afilado!"
+        }
+    },
+    {
+        "id": 21,
+        "bioma": "Estructuras y Ruinas",
+        "nombre": "🏛️ Academia Mágica en Ruinas",
+        "descripcion": "bibliotecas colapsadas con libros flotando en gravedad cero",
+        "foto": "https://files.evogb.win/woQUiO.jpg",
+        "mensajes": {
+            "exito": "Descifraste protecciones arcanas en la sala 12 saqueando pergaminos perdidos sin que los orbes de luz guardián te detectasen a pesar de la gravedad fluctuante.",
+            "derrota_menor": "Un hechizo inestable te dejó sordo con pérdida parcial de movimiento. Apenas pudiste huir robando pequeños grimorios con tremenda dificultad ardosa.",
+            "emboscada": "¡El espectro del Archiduque colérico arrojó fuego inmaterial derramando el alma y derrumbando inmortales muros con tu ser sepultado adentro en olvido total!"
+        }
+    },
+    {
+        "id": 22,
+        "bioma": "Estructuras y Ruinas",
+        "nombre": "🕰️ Torre del Reloj Roto",
+        "descripcion": "una gigantesca maquinaria de engranajes que doblan el tiempo",
+        "foto": "https://files.evogb.win/2acemt.jpg",
+        "mensajes": {
+            "exito": "Navegaste el laberinto temporal y congelaste el espacio robando engranajes del mismísimo Cronos obteniendo recompensa legendaria en una coreografía perfecta fluida.",
+            "derrota_menor": "Un salto temporal falló y desgarró y envejeció bruscamente parte de tu espalda y piernas al tiempo logrando tomar tesoros por el choque inexperto pero heróico.",
+            "emboscada": "¡Quedaste envuelto eternamente un minuto exacto destrozando cordura y cuerpo por miles de ciclos sin descanso con la aguja letal masacrando esperanza ajena!"
+        }
+    },
+    {
+        "id": 23,
+        "bioma": "Estructuras y Ruinas",
+        "nombre": "🔥 Catacumbas del Rey Exánime",
+        "descripcion": "pasillos subterráneos iluminados por fuego azul",
+        "foto": "https://files.evogb.win/fwyafS.jpg",
+        "mensajes": {
+            "exito": "Apagaste las flamas de tumba azul superando a las brujas malditas extirpando el botín necrológico más puro del sarcófago prohibido absoluto del rey decaído impecable.",
+            "derrota_menor": "Aspiraste hollín profano que debilitó pulmones al máximo perdiendo valiente gran salud por oro putrefacto que sin embargo sirvió un propósito letal valioso para sobrevivir.",
+            "emboscada": "¡El mismísimo Rey de la penumbra clavó acero embrujado abriendo fatal las barrigas cobardes sepultándote con gárgolas antes de parpadear!"
+        }
+    },
+    {
+        "id": 24,
+        "bioma": "Estructuras y Ruinas",
+        "nombre": "⚙️ Ciudadela Mecánica Abandonada",
+        "descripcion": "una urbe de latón impulsada por vapor que sigue funcionando sola",
+        "foto": "https://files.evogb.win/kvjWMA.jpg",
+        "mensajes": {
+            "exito": "Burlaste defensas automatizadas piratas y envenenaste combustible vaporizado dominando todas las factorías ocultas extrayendo piezas ultra exóticas sin rival.",
+            "derrota_menor": "Fallas del pistón de latón te arrojaron agua ferviente por media cara. Arrancaste diamantes brutos soportando la asolada de vapor hirviente en extremo valiente.",
+            "emboscada": "¡Un escuadrón autómata de la policía decrépita giró sierras sobre tu pecho demoliendo toda tu resistencia con metal abrasador!"
+        }
+    },
+    {
+        "id": 25,
+        "bioma": "Estructuras y Ruinas",
+        "nombre": "🌌 Templo del Fin del Mundo",
+        "descripcion": "un altar blanco suspendido sobre el inmenso vacío estelar",
+        "foto": "https://files.evogb.win/v6LQw9.jpg",
+        "mensajes": {
+            "exito": "Meditaste en el filo del universo. Comulgaste los dioses del silencio profundo obteniendo su fragmento y la recompensa cósmica sagrada impune de caos oscuro.",
+            "derrota_menor": "Te asomaste y el vacío jaló retinas lastimando en profundidad el coraje real tuyo arrancando por un hilo del balcón inmenso llevándote oro apenas para calmar el pánico ardiente extremo.",
+            "emboscada": "¡Te perdiste mirando abajo y las sombras arrancaron tu propio ser arrojando al precipicio celestial triturándote a merced del silencio y frío infinitos!"
+        }
+    },
+    {
+        "id": 26,
+        "bioma": "Dimensionales / Sobrenaturales",
+        "nombre": "💎 Dimensión de Cristal",
+        "descripcion": "un espacio infinito de prismas reflectantes",
+        "foto": "https://files.evogb.win/utfol9.jpg",
+        "mensajes": {
+            "exito": "Evitaste tus dobles reflectantes asesinos rompiendo el cristal central maestro de forma quirúrgica dominando toda la física prisma brillante perfecta.",
+            "derrota_menor": "Un espejo errático explotó tajando hombros, extremidad e irrumpiendo piel; escapaste adoloridísimo con cristales en tu manto sagrado pero con botín valeroso seguro.",
+            "emboscada": "¡Cientos de reflectos vivos de ti mismo usaron cada miedo clavando navajas eternamente en agonía visual perpetua y brutal!"
+        }
+    },
+    {
+        "id": 27,
+        "bioma": "Dimensionales / Sobrenaturales",
+        "nombre": "☁️ Mar de Nubes Invertido",
+        "descripcion": "un plano donde caminas sobre las nubes y el cielo está abajo",
+        "foto": "https://files.evogb.win/2Vw7Hn.jpg",
+        "mensajes": {
+            "exito": "Usaste la anti-gravedad para bucear nube alta sacando tesoros divinos perdidos en algodón suave de inmortales deidades caídas antes con audacia invicta intocable.",
+            "derrota_menor": "Mareos cósmicos golpearon mente; caíste temporal al fondo del cielo rompiendo cráneo falso antes de subir y huir empacando riquezas de deidad pequeña.",
+            "emboscada": "¡Relámpagos anti-magnéticos partieron las raíces celestes ahogándote violentísimo con plomo oscuro envuelto en tempestad y truenos sin fin ahogo maldito!"
+        }
+    },
+    {
+        "id": 28,
+        "bioma": "Dimensionales / Sobrenaturales",
+        "nombre": "🌫️ Reino de Purgatorio Sombrío",
+        "descripcion": "un mundo sin colores donde todos los sonidos son ecos",
+        "foto": "https://files.evogb.win/yyOUmj.jpg",
+        "mensajes": {
+            "exito": "No mostraste debilidad frente a los fantasmas propios limpiando la energía sombría y extrayendo metales de ceniza maldita sin sucumbir absoluto a la debilidad jamás.",
+            "derrota_menor": "Tu energía drenó hasta casi matarte por frío existencial; logras empujar las puertas y robar riquezas frías temblando débil pero no lo suficiente a tu fin.",
+            "emboscada": "¡Legiones que no perdonan de los tristes caídos aplastaron el pecho asaltando mente hasta borrarte dejando cascarón vacío e inerte frente a un desahucio macabro!"
+        }
+    },
+    {
+        "id": 29,
+        "bioma": "Dimensionales / Sobrenaturales",
+        "nombre": "🌀 Horizonte de Sucesos Místico",
+        "descripcion": "el borde de un agujero negro hecho puramente de magia densa",
+        "foto": "https://files.evogb.win/2gE6UR.jpg",
+        "mensajes": {
+            "exito": "Pescaste en la destrucción del evento universal, obteniendo polvo mágico estelar ultra exótico superando toda la fuerza devoradora oscura imbatible del vacío final.",
+            "derrota_menor": "El agujero deformó el tiempo de tu dedo causando necrosis mística grave logrando apartarte antes de absorber todo llevando gemas pesadas y oscuras letales victoriosamente.",
+            "emboscada": "¡El borde engulló enteramente la nave astillando hasta la luz misma y tus huesos compactando tu masa en tamaño atómico asesino atroz cruel e infame!"
+        }
+    },
+    {
+        "id": 30,
+        "bioma": "Dimensionales / Sobrenaturales",
+        "nombre": "✨ Santuario de la Memoria",
+        "descripcion": "un salón lleno de esferas que muestran el pasado del universo",
+        "foto": "https://files.evogb.win/QO8Bga.jpg",
+        "mensajes": {
+            "exito": "Evitaste ver pasados prohibidos enfocándote y saqueando recuerdos puros diamantes líquidos conservando la gloria mística incorrupta total ante la omnipotencia callada.",
+            "derrota_menor": "Miraste tu propia muerte pasada fracturando brutal cerebro unida con sangre manante nasal ganando joyas por costo del tormento infernal de los profetas rotos.",
+            "emboscada": "¡El pasado cambió y nunca exististe! Agonía pura se manifestó anulando a golpes todo cuerpo aplastando cordura total destruyendo recuerdos vivos sin esperanza pura."
+        }
+    },
+    {
+        "id": 31,
+        "bioma": "Mundo Humano / Urbano Fantasía",
+        "nombre": "🏮 Callejón de los Yokai",
+        "descripcion": "un rincón neón escondido en Tokio donde comercian los demonios",
+        "foto": "https://files.evogb.win/xebxcx.jpg",
+        "mensajes": {
+            "exito": "Robaste en las sombras a la yakuza demoníaca cruzando callejones luces de neon con maestría ágil recuperando yenes ensangrentados malditos e intocables perfectos.",
+            "derrota_menor": "Un demonio gordo asestó cuchillo neón quemante en tu brazo escapando tú bajo lluvia con honor sangriento robado con la bolsa repleta apenas vivos ambos pero feliz del botín masivo.",
+            "emboscada": "¡Emboscado por Tengus invisibles! Múltiples disparos de energía maligna ametrallaron de balazos tu espalda derribando sobre basura todo de una de un tajo total y fatal."
+        }
+    },
+    {
+        "id": 32,
+        "bioma": "Mundo Humano / Urbano Fantasía",
+        "nombre": "🧪 Mercado Negro Subterráneo",
+        "descripcion": "un laberinto de tiendas clandestinas vendiendo objetos malditos",
+        "foto": "https://files.evogb.win/bsoWdf.jpg",
+        "mensajes": {
+            "exito": "Seduciste y timaste a brujos desquiciados asaltando su mercancía vendiéndola doble a guardias corruptos haciendo negocio redondo limpio ganando reputación absoluta ilícita.",
+            "derrota_menor": "Descubrieron la farsa propinando paliza mágica, arrastrándote afuera moribundo lograste escapar escondiendo orbes debajo del fango en el dolor agudo e inmenso cruel valiente.",
+            "emboscada": "¡Una runa estafadora ató cadenas malditas en tus huesos esclavizando la cacería cortando cabezas en sacrificio inmolando tu honor trágico a plena luz subterránea cruel!"
+        }
+    },
+    {
+        "id": 33,
+        "bioma": "Mundo Humano / Urbano Fantasía",
+        "nombre": "🚂 Estación de Trenes Espiritual",
+        "descripcion": "andenes nebulosos donde los espectros esperan su tren",
+        "foto": "https://files.evogb.win/Sgfr0y.jpg",
+        "mensajes": {
+            "exito": "Asaltaste el vagón del tren del hades logrando evacuar monedas de caronte fantasma en movimiento impecable antes que tocara terreno espectral fatal invicto.",
+            "derrota_menor": "Tropezaste bajando del andén veloz dislocando tu brazo mientras guardas fantasmas rajaban espaldas huyendo y riendo de terror extremo recolectando metales sucios pagables de forma.",
+            "emboscada": "¡El conductor poseído te arrolló debajo de la furgoneta astral triturando carne viva con rieles infernales sin un fin de misericordia destripado letal ferozmente dolor inmenso!"
+        }
+    },
+    {
+        "id": 34,
+        "bioma": "Mundo Humano / Urbano Fantasía",
+        "nombre": "🏰 Barrio Gótico Inundado",
+        "descripcion": "una antigua ciudad victoriana hundida a medias en el océano",
+        "foto": "https://files.evogb.win/Q1cktC.jpg",
+        "mensajes": {
+            "exito": "Nadadores no debían estar aquí. Asaltaste la mansión del conde vampiro abisal llevándote herencias victorianas doradas en puro mar victorioso del terror vampírico limpio intachable.",
+            "derrota_menor": "Murciélagos marinos drenaron parte letal de tu vida pero tú pescaste rubíes con red asomando a flote moribundo tosiendo de terror extremo y sangre en mar negro huyendo vivo.",
+            "emboscada": "¡Cientos vampiros emergiendo rasgados te desgarraron a la parte baja tirando hasta ahogarte empalado letal monstruos infames torturadores brutales locos por su comida frita mortal y triste."
+        }
+    },
+    {
+        "id": 35,
+        "bioma": "Mundo Humano / Urbano Fantasía",
+        "nombre": "🏴‍☠️ Castillo Flotante del Gremio",
+        "descripcion": "una inmensa base pirata voladora construida con globos y hierro",
+        "foto": "https://files.evogb.win/fsPsqI.jpg",
+        "mensajes": {
+            "exito": "Saboteaste amarras saltando del globo rey atrayendo la fama pirata voladora estallando todos los barriles de hierro salvando riquezas gloriosas del cielo azul con maestría aérea implacable sublime gloriosa y perfecta de admirar al unísono de dioses.",
+            "derrota_menor": "Un balazo en ala quemó pluma fuerte, te dejó cayendo cojo sobre fardo de paja salvador y pudiste apenas recoger diamantes piratas cojeando fuerte y duro pero rico y vencedor.",
+            "emboscada": "¡Balas de cañón te partieron todo el esternón empujando cuerpo fuera barco cayendo sin fin mientras los gritos aplastaban aéreos letales crueles sobre cielo sin piedad final e imperdonable con derrota épica para bardos tristes en el infierno vil brutal letal e inmenso dolor profundo."
+        }
+    },
+    {
+        "id": 36,
+        "bioma": "Subterráneos y Cuarteles",
+        "nombre": "⛏️ Mina del Resplandor Dorado",
+        "descripcion": "túneles saturados del brillo cegador de un mineral extraño",
+        "foto": "https://files.evogb.win/m6BkrM.jpg",
+        "mensajes": {
+            "exito": "Cegado, utilizaste ecos puros aplastando defensores extrayendo el oro puro de ley que abunda del resplandor salvando la mina brillante sin sufrir y salir triunfante glorioso e inmenso de rico sagrado y eterno dominando todo.",
+            "derrota_menor": "Envenenamiento mineral debilitó tus piernas y quemó parcialmente visión logrando arrancar parte la de mina de oro puro y huir gateando de la brillante pero brutal trampa subterránea de muerte rica envidiada terrible y sangrienta ganando la apuesta final.",
+            "emboscada": "¡El mineral radioactivo purificó órganos vitales disolviendo alma hirviendo viva quemadura nuclear fatal sobre la tumba gloriosa de los ignorantes locos aplastantes mortales crueles aplastando tu miseria y fin profundo cruel brutal devastador aniquilador con gran y potente horror innegable amargo desalmado del fondo final."
+        }
+    },
+    {
+        "id": 37,
+        "bioma": "Subterráneos y Cuarteles",
+        "nombre": "⛓️ Prisión Tártaro",
+        "descripcion": "la cárcel más profunda del mundo, guardada por gólems de piedra",
+        "foto": "https://files.evogb.win/4udfjd.jpg",
+        "mensajes": {
+            "exito": "Dominaste la fuga logrando corromper sistemas, sacando reos famosos a cambio de enormes diamantes pagando su rescate limpiamente bajo tus términos y logrando riqueza e insultos ilesos majestuosa impoluta de un gran y potente explorador victorioso invicto incontrolable dominando golem y acero con inteligencia pura ganando la mayor fortuna del subsuelo negro.",
+            "derrota_menor": "Desviando lanzas gólem en tus piernas sufriste dolor sangrante logrando escabullir gemas presidiarias saliendo al pozo principal pero requiriendo ayuda grande letal pero un botín gigante seguro inmenso cruel pero favorable ante todo el terror agudo del sistema oscuro infernal corrupto ganando valerosa fama pero pidiendo clemencia al cielo.",
+            "emboscada": "¡Triturado vivo a manos pesadas bajo martillos gigantes rocosos dejándote pudrir sin aire luz encerrando cadáver triturado eternamente en celda infernal del dolor más profundo castigador y sin ley de la tumba de dioses caídos monstruosos crueles e infernales letales castigando a mortales tristes destripando su osadía fútil ridícula vergonzosa penosa inútil trágica aniquiladora e insufrible en absoluto extremo del abismo insano putrefacto eterno del dolor final."
+        }
+    },
+    {
+        "id": 38,
+        "bioma": "Subterráneos y Cuarteles",
+        "nombre": "🩸 Coliseo Sangriento",
+        "descripcion": "arenas de combate manchadas de eras de peleas de gladiadores",
+        "foto": "https://files.evogb.win/bgeNDg.jpg",
+        "mensajes": {
+            "exito": "Venciste a tres leones demoníacos en combate directo bajo los hurras del público oscuro llevándote fama monedas estandarte bañado puro intacto glorioso intocable supremo valeroso héroe gladiador de la edad de acero sangre y victoria dorada inmortalizada ganadora de riqueza total y sagrada bendita del fuego de honor de dioses caídos gloriosos alabados del estadio completo sangrante eterno puro supremo.",
+            "derrota_menor": "Un tajo vil por espalda de trampa arena arrojó dolor extremo logrando ensartar tu tridente sobreviviendo apaleado y amado por multitudes logrando oro seguro en manos muertas tu gloria duele y punza fuerte pero oro de la arena jamás despreciado y aplaudido en la inmensa miseria heróica pura de honor valeroso del final ganado con sudor lágrimas dolor punzante ardiente sangriento heroico triunfador aplastante trágico hermoso cruel victorioso absoluto.",
+            "emboscada": "¡Los campeones traicionaron desatando cincuenta perros del inframundo rasgando yuca carne pulmón todo triturado ante burla general perdiendo riqueza humillado muerto aplastado devorado por arena infame vil del coliseo más demente y brutal cruel sangrante desgarrador inhumano infeliz espantoso sin clemencia ninguna torturando cada pulso nervioso de la agonía agónica sufriente del guerrero caído pisoteado escupido destruido humillado acabado final horrible y devastador para nadie jamás en la memoria asoladora eterna infame e inhumana y bestial de dioses podridos."
+        }
+    },
+    {
+        "id": 39,
+        "bioma": "Subterráneos y Cuarteles",
+        "nombre": "🦬 Laberinto del Minotauro",
+        "descripcion": "pasillos de setos oscuros que cambian de forma constantemente",
+        "foto": "https://files.evogb.win/2P2SRL.jpg",
+        "mensajes": {
+            "exito": "Siguiendo el trazo arcaico engañaste mente y mito, decapitando minotauro real llevándote cofres de joya de reyes minoicos antiguo sin rozar armadura dominando laberinto y bestia con maestría insuperable dorada pulcra e implacable fuerte valiente heroica superior ganando todo su premio real sagrado del final triunfante grandioso maravilloso estupendo invicto intocable superior del cielo alabado espléndido valioso ganador divino.",
+            "derrota_menor": "Un giro engañoso clavó trampa en tu tórax quebrado en sudor cazaste el monstruo sacando ganancia pero sufriendo dolor maldito trampa cruel sangrando sin cesar ganando botín noble arcaico precioso de un peligro eminente agudo sofocante y trágico victorioso adolorido agonizante valiente desesperado pero vencedor triunfante del calvario oscuro del final laberíntico tortuoso sinuoso letal.",
+            "emboscada": "¡El Minotauro colosal partió pared triturando cráneo escudo con masivo pisoton mortal aplastante del horror antiguo perdiendo todo sin escape al destierro maldito brutal sin ley sin luz devorado mutilado aplastado asesinado destripado aniquilado humillado y acabado perdedor letal trágico fin sombrío espeluznante destellante sangrante maldoso y atroz infernal destrozado y olvidado muerto por siempre jamas bestial letal infame dolor sordo cruel e inhumano total rotundo fin destructivo del cazador desdichado!"
+        }
+    },
+    {
+        "id": 40,
+        "bioma": "Subterráneos y Cuarteles",
+        "nombre": "🔔 Cámara de las Almas Resonantes",
+        "descripcion": "un salón inmenso lleno de campanas que suenan solas",
+        "foto": "https://files.evogb.win/IzIXWV.jpg",
+        "mensajes": {
+            "exito": "Tus oídos sordos ayudaron superando los gritos de muerte dominando el espíritu guardián llevándote energía áurea resonante intacta sin rozar armadura dominando la acústica mágica de los infiernos triunfante.",
+            "derrota_menor": "Sufriendo hemorragia timpánica logras sacar diamante espiritual cayendo al umbral sangrante del terror rítmico perdiendo vida valiosa a cambio del botín supremo milenario adolorido sin par vencedor del caos armónico.",
+            "emboscada": "¡Campanadas espectrales masivas destrozaron mente materia esqueleto órganos reducidos a un polvo espectral y ceniza borrado bajo sinfonía trágica sangrante infernal brutal y macabra sin dejar ningún tipo de existencia divina o letal infame desalmado destruido fútil inútil desgarrador fatal e inhumano para un fin doloroso final!"
+        }
+    },
+    {
+        "id": 41,
+        "bioma": "Capitales y Gremios",
+        "nombre": "🛡️ Bastión Circular del Principiante",
+        "descripcion": "una colosal ciudad amurallada anular con techos de teja roja, canales cristalinos y avenidas empedradas",
+        "foto": "https://files.evogb.win/ojgbV6.jpg",
+        "mensajes": {
+            "exito": "Completaste tus primeros encargos en el Bastión Circular, comerciando con artesanos locales y recibiendo la generosa paga de los burgomaestres de la capital anular.",
+            "derrota_menor": "Una riña callejera en los suburbios de piedra te dejó con hematomas y la guardia te multó, aunque lograste conservar parte de tus ganancias.",
+            "emboscada": "¡Un escuadrón de desertores armados te acorraló en un callejón ciego del bastión! Fuiste despojado de tu equipo y arrojado inconsciente al foso de la muralla."
+        }
+    },
+    {
+        "id": 42,
+        "bioma": "Capitales y Gremios",
+        "nombre": "🍺 Taberna y Tablón del Gremio de Rango S",
+        "descripcion": "una bulliciosa posada de roble con jarras espumosas y un monumental tablón repleto de pergaminos sellados con cera roja",
+        "foto": "https://files.evogb.win/jwdjYK.jpg",
+        "mensajes": {
+            "exito": "Aceptaste y cumpliste una misión de alto rango del tablón del gremio, regresando entre los vítores y aplausos de veteranos para reclamar un jugoso saco de oro.",
+            "derrota_menor": "Te involucraste en una feroz trifulca de aventureros borrachos; saliste con una jarra rota en la cabeza y un ojo morado, pero con la recompensa en el bolsillo.",
+            "emboscada": "¡Mercenarios siniestros infiltrados en la taberna envenenaron tu jarra de hidromiel! Caíste paralizado al suelo de madera mientras te saqueaban hasta el último centavo."
+        }
+    },
+    {
+        "id": 43,
+        "bioma": "Capitales y Gremios",
+        "nombre": "⛵ Astillero Celestial de Galeones de Maná",
+        "descripcion": "muelles de roca sobre un cañón de nubes donde galeones de madera flotan gracias a gigantescos cristales de levitación azul",
+        "foto": "https://files.evogb.win/EgAYqx.jpg",
+        "mensajes": {
+            "exito": "Realizaste con destreza el mantenimiento de los cristales de levitación de un galeón aéreo, recibiendo valiosas piedras celestes y oro de los capitanes.",
+            "derrota_menor": "Una ráfaga de viento huracanado en los muelles de granito te arrojó contra el casco de hierro, dejándote con costillas fisuradas pero con el botín seguro.",
+            "emboscada": "¡Piratas del éter abordaron sorpresivamente el astillero desatando cañonazos de maná! El retroceso te lanzó al vacío y apenas sobreviviste enganchado a un cabo roto."
+        }
+    },
+    {
+        "id": 44,
+        "bioma": "Capitales y Gremios",
+        "nombre": "🔨 Distrito de las Forjas de Mithril",
+        "descripcion": "una urbe subterránea enana iluminada por ríos de lava fundida que alimentan yunques titánicos e hileras de lingotes de plata azul",
+        "foto": "https://files.evogb.win/SM16Az.jpg",
+        "mensajes": {
+            "exito": "Ayudaste a los maestros forjadores enanos a templar armaduras legendarias en la lava viva, obteniendo lingotes de mithril relucientes y suculenta recompensa.",
+            "derrota_menor": "Una chispa de lava ardiente te quemó la piel mientras manipulabas los crisoles de mithril; aguantaste el dolor y huiste con un puñado de esquirlas valiosas.",
+            "emboscada": "¡Un fallo en las compuertas de magma desató una ola de lava y vapor ardiente! Sufriste quemaduras de tercer grado y tuviste que arrastrarte para salvar la vida."
+        }
+    },
+    {
+        "id": 45,
+        "bioma": "Capitales y Gremios",
+        "nombre": "🌳 Santuario Urbano bajo las Raíces de Yggdrasil",
+        "descripcion": "un asentamiento élfico edificado entre titánicas raíces leñosas donde puentes de piedra cruzan haces de luz diurna filtrada",
+        "foto": "https://files.evogb.win/0WxQaY.jpg",
+        "mensajes": {
+            "exito": "Cosechaste savia sagrada cristalizada en las altas raíces de Yggdrasil y fuiste bendecido por los ancianos elfos con tesoros de la naturaleza.",
+            "derrota_menor": "Resbalaste por las húmedas raíces musgosas cayendo sobre un puente de piedra; magullado y cojeando, salvaste un frasco de rocío sagrado.",
+            "emboscada": "¡Espíritus del bosque corrompidos cayeron de las alturas del dosel! Sus espinas te atravesaron sin compasión, dejándote al borde de la muerte."
+        }
+    },
+    {
+        "id": 46,
+        "bioma": "Mazmorras y Torres de Babel",
+        "nombre": "🔮 Cámara del Núcleo de la Mazmorra Viva",
+        "descripcion": "una cavernosa bóveda en penumbras donde un cuarzo carmesí flotante late conectado por venas minerales como un corazón vivo",
+        "foto": "https://files.evogb.win/EWqpEB.jpg",
+        "mensajes": {
+            "exito": "Sincronizaste tu maná y fragmentaste una esquirla pura del núcleo palpitante de la mazmorra, escapando con una inmensa gema de energía antes de que las paredes cerraran.",
+            "derrota_menor": "Las pulsaciones del núcleo resonaron en tu pecho causándote hemorragia interna, pero arrancaste cristales carmesí antes de evacuar tambaleante.",
+            "emboscada": "¡La mazmorra reconoció tu intrusión y contrajo sus paredes rocosas aplastando tus huesos! Saliste expulsado con heridas letales y las manos vacías."
+        }
+    },
+    {
+        "id": 47,
+        "bioma": "Mazmorras y Torres de Babel",
+        "nombre": "👑 Salón del Trono del Eclipse Eterno",
+        "descripcion": "una catedral gótica desmoronada bajo un cielo púrpura con eclipse solar perenne presidida por un imponente trono de basalto negro",
+        "foto": "https://files.evogb.win/jmKH3T.jpg",
+        "mensajes": {
+            "exito": "Desafiaste la sombra del trono maldito bajo la corona del eclipse, saqueando las reliquias de obsidiana del Rey Demonio intactas y resplandecientes.",
+            "derrota_menor": "La miasma del eclipse corroyó tu armadura y nubló tus ojos de pesadillas, pero escapaste del castillo con un cetro demoníaco de gran valor.",
+            "emboscada": "¡El avatar de la sombra despertó en el trono y desató una ráfaga de vacío abrasador! Tu carne fue carbonizada y escapaste milagrosamente arrastrándote por las cenizas."
+        }
+    },
+    {
+        "id": 48,
+        "bioma": "Mazmorras y Torres de Babel",
+        "nombre": "🗼 Aguja de Babel",
+        "descripcion": "una torre de proporciones inauditas cuyos arcos y muros circulares de piedra milenaria perforan las nubes hacia el infinito",
+        "foto": "https://files.evogb.win/c3yRpp.jpg",
+        "mensajes": {
+            "exito": "Superaste los pisos de pruebas ascendiendo a través de las nubes de Babel, abriendo cofres de sellos ancestrales colmados de riquezas arcanas.",
+            "derrota_menor": "Un autómata de bronce guardián te arrojó desde una cornisa; amortiguaste la caída con magia pero tus piernas sufrieron graves fracturas tras el saqueo.",
+            "emboscada": "¡Una trampa gravitacional del piso superior invirtió la física arrojándote contra los pilares de granito! Caíste derribado en un mar de escombros sin aliento."
+        }
+    },
+    {
+        "id": 49,
+        "bioma": "Mazmorras y Torres de Babel",
+        "nombre": "📦 Bóveda del Tesoro Maldito y Cofres Miméticos",
+        "descripcion": "una húmeda cripta repleta de montañas de monedas de oro antiguo y arcones de roble con tallados que ocultan hileras de colmillos y resina viscosa",
+        "foto": "https://files.evogb.win/whbxIE.jpg",
+        "mensajes": {
+            "exito": "Identificaste con astucia las sutiles babas del cofre mimético, neutralizándolo a tiempo para despojar la cámara de montones de oro puro.",
+            "derrota_menor": "El falso cofre lanzó un mordisco feroz que trituró tu guantelete y desgarró tu brazo, pero lograste decapitarlo y arrebatarle su botín interior.",
+            "emboscada": "¡Tres cofres miméticos abrieron fauces viscosas atrapándote en una emboscada letal! Sus colmillos trituraron tu carne y perdiste todo tu oro al huir desangrándote."
+        }
+    },
+    {
+        "id": 50,
+        "bioma": "Mazmorras y Torres de Babel",
+        "nombre": "🌉 Puente del Juicio sobre la Fosa de Magma",
+        "descripcion": "un colgante y agrietado sendero de losas suspendido sobre un rugiente abismo subterráneo de magma ardiente que deforma el aire",
+        "foto": "https://files.evogb.win/jFxW1L.jpg",
+        "mensajes": {
+            "exito": "Cruzaste con paso firme el estrecho puente sorteando fumarolas de fuego subterráneo, asegurando el botín de la cripta volcánica al otro extremo.",
+            "derrota_menor": "Una de las losas de piedra se desplomó bajo tus pies; quedaste colgado del borde sufriendo quemaduras por radiación térmica pero lograste subir con las gemas.",
+            "emboscada": "¡Una erupción súbita de magma abrasó los cabos del puente desatando un infierno de fuego! El calor consumió tu armadura y caíste desvanecido por el humo venenoso."
+        }
+    },
+    {
+        "id": 51,
+        "bioma": "Ecosistemas y Zonas de Caza",
+        "nombre": "💧 Arroyo de los Slimes de Rocío Azul",
+        "descripcion": "un idílico riachuelo matutino poblado por esferas gelatinosas transparentes que flotan sobre piedras de río refractando la luz solar",
+        "foto": "https://files.evogb.win/5gd4Ti.jpg",
+        "mensajes": {
+            "exito": "Recolectaste los núcleos gelatinosos puros de los slimes sin dañarlos, obteniendo preciado fluido alquímico de alto valor comercial.",
+            "derrota_menor": "Un slime gigante te engulló la cabeza con su ácido digestivo; lograste reventarlo con tu daga, saliendo empapado, mareado y con ardor dérmico.",
+            "emboscada": "¡Decenas de slimes ácidos se fusionaron en un coloso amorfo que disolvió tu equipo y consumió tu oxígeno! Huiste asfixiado y en estado deplorable."
+        }
+    },
+    {
+        "id": 52,
+        "bioma": "Ecosistemas y Zonas de Caza",
+        "nombre": "🕸️ Bosque Envuelto en Seda de Arácnido Gigante",
+        "descripcion": "un pinar gélido al amanecer completamente amortajado por gruesos mantos blancos de telaraña tan resistentes como velas de barco",
+        "foto": "https://files.evogb.win/a9YcRi.jpg",
+        "mensajes": {
+            "exito": "Cortaste con precisión las redes de seda indestructible sin activar las vibraciones de alarma, cosechando hilos de acero natural y huevos arcanos.",
+            "derrota_menor": "Quedaste pegado a una tela gigante y una araña del tamaño de un caballo te picó con veneno paralizante; lograste soltarte con fuego sufriendo fiebre alta.",
+            "emboscada": "¡Cientos de crías y una matriarca arácnida surgieron de las copas envolviéndote en un capullo mortal! Apenas pudiste rasgar la seda antes de ser devorado vivo."
+        }
+    },
+    {
+        "id": 53,
+        "bioma": "Ecosistemas y Zonas de Caza",
+        "nombre": "🗿 Pradera de los Titanes de Piedra Musgosa",
+        "descripcion": "una tundra cubierta de pasto salvaje donde montículos de granito y líquenes esconden rostros colosales de gólems dormidos",
+        "foto": "https://files.evogb.win/8pEuwH.jpg",
+        "mensajes": {
+            "exito": "Extrajiste núcleos de geoda raras de las espaldas rocosas de los titanes dormidos con suma cautela, retirándote con riquezas minerales invaluables.",
+            "derrota_menor": "El titán despertó pesadamente al sentir tu cincel y un sacudón sísmico te lanzó contra un montículo, lesionando tu espalda pero reteniendo el botín.",
+            "emboscada": "¡Dos colosos de piedra se pusieron en pie desatando un terremoto devastador! Sus pisadas machacaron el suelo aplastando tu cuerpo bajo toneladas de roca."
+        }
+    },
+    {
+        "id": 54,
+        "bioma": "Ecosistemas y Zonas de Caza",
+        "nombre": "🐲 Caldera de Anidación de los Dragones de Magma",
+        "descripcion": "un campo volcánico de columnas de basalto con nidos de cáscaras minerales del tamaño de rocas que emiten calor telúrico interno",
+        "foto": "https://files.evogb.win/4VAG6p.jpg",
+        "mensajes": {
+            "exito": "Burlaste el olfato de los dragones de magma y saqueaste restos de escamas doradas y cáscaras ígneas de sus gigantescos nidos basálticos.",
+            "derrota_menor": "Una ráfaga de aliento sulfuroso y brasas te alcanzó en la huida, chamuscando tu capa y piel pero permitiéndote salvar un valioso fragmento de huevo.",
+            "emboscada": "¡La dragona alfa retornó de los cielos escupiendo un torrente de fuego carmesí directo a tu posición! Tu escudo fue fundido y sobreviviste con quemaduras críticas."
+        }
+    },
+    {
+        "id": 55,
+        "bioma": "Ecosistemas y Zonas de Caza",
+        "nombre": "🌺 Jungla de la Flora Devoradora",
+        "descripcion": "una densa pluviselva donde carnívoras gigantescas combinan pétalos de Rafflesia y fauces de Venus con espinas y néctar pegajoso",
+        "foto": "https://files.evogb.win/biFDyN.jpg",
+        "mensajes": {
+            "exito": "Neutralizaste las fauces de la rafflesia colosal con dardos adormecedores, extrayendo gotas de su néctar ultra-concentrado con un valor incalculable.",
+            "derrota_menor": "Un látigo de espinas punzantes te azotó el torso mientras recolectabas polen, dejándote bañado en veneno corrosivo pero con ganancias intactas.",
+            "emboscada": "¡Las fauces carnívoras de la planta monstruo se cerraron sobre ti disolviendo tu armadura en ácido digestivo! Forzaste sus fibras con tu espada rota para no ser digerido."
+        }
+    },
+    {
+        "id": 56,
+        "bioma": "Fenómenos de Maná y Climas Mágicos",
+        "nombre": "🌧️ Estepa de la Lluvia Invertida de Éter",
+        "descripcion": "una altiplanicie inundada al crepúsculo donde gotas luminosas de agua de maná ascienden flotando desde el suelo hacia las nubes",
+        "foto": "https://files.evogb.win/TEi3en.jpg",
+        "mensajes": {
+            "exito": "Atrapaste frascos de lluvia ascendente cargados de éter puro, sintiendo una ligereza celestial que triplicó tus facultades físicas y tus arcas.",
+            "derrota_menor": "El cambio de gravedad invertida te hizo flotar descontroladamente estrellándote contra unas rocas al descender; mareado pero con botín etéreo.",
+            "emboscada": "¡Un vórtice de éter invertido desató un ciclón antigravitatorio que te elevó a gran altitud para luego soltarte! El impacto rompió tus huesos contra el fango."
+        }
+    },
+    {
+        "id": 57,
+        "bioma": "Fenómenos de Maná y Climas Mágicos",
+        "nombre": "🍂 Arboleda del Otoño de Hojas de Oro",
+        "descripcion": "un bosque de corteza blanca cuyas hojas están hechas de láminas de oro batido y resina ambarina que brillan con destellos dorados",
+        "foto": "https://files.evogb.win/DMGkSO.jpg",
+        "mensajes": {
+            "exito": "Llenaste tus sacos con el follaje de oro puro caído de las ramas milenarias, paseando triunfante por la alfombra dorada del bosque de ámbar.",
+            "derrota_menor": "Las hojas de oro afiladas como navajas te tajaron las manos con una ráfaga de viento; vendaste tus heridas y te marchaste con el metal precioso.",
+            "emboscada": "¡Un tornado de cuchillas doradas se desató en la arboleda desolándolo todo a su paso! Tu piel fue acribillada por miles de tajos metálicos lacerantes."
+        }
+    },
+    {
+        "id": 58,
+        "bioma": "Fenómenos de Maná y Climas Mágicos",
+        "nombre": "⚡ Tundra de los Relámpagos Congelados",
+        "descripcion": "un desierto polar donde relámpagos de hielo azul brillante quedaron suspendidos y solidificados entre el cielo y la nieve perpetua",
+        "foto": "https://files.evogb.win/0Uk6hM.jpg",
+        "mensajes": {
+            "exito": "Extrajiste relámpagos congelados sin descargar su corriente estática, vendiendo las agujas de rayo polar a magos del gremio por una fortuna.",
+            "derrota_menor": "Una descarga eléctrica residual descargó sobre tu espalda helada al cortar el hielo conductor; paralizado y con temblores, aseguraste tu premio.",
+            "emboscada": "¡La estructura de un relámpago colapsó liberando miles de voltios criogénicos a la vez! El choque congeló tu sangre y calcinó tus nervios dejándote postrado."
+        }
+    },
+    {
+        "id": 59,
+        "bioma": "Fenómenos de Maná y Climas Mágicos",
+        "nombre": "🌌 Colinas de los Dientes de León Astrales",
+        "descripcion": "colinas nocturnas salpicadas de flores gigantes de vilano plateado que sueltan semillas fosforescentes flotando bajo las estrellas",
+        "foto": "https://files.evogb.win/GUbu4y.jpg",
+        "mensajes": {
+            "exito": "Guiaste tus pasos entre la danza de esporas astrales, recolectando polvo estelar fosforescente que destila el poder de las constelaciones lejanas.",
+            "derrota_menor": "El polen astral te provocó una ensoñación hipnótica que casi te hace caminar hacia un risco; despertaste aturdido pero con esporas plateadas valiosas.",
+            "emboscada": "¡Espíritus estelares protectores despertaron en las colinas barriendo la zona con un haz cegador! Perdiste el sentido y fuiste expulsado sin posesiones."
+        }
+    },
+    {
+        "id": 60,
+        "bioma": "Fenómenos de Maná y Climas Mágicos",
+        "nombre": "♨️ Valle Geotérmico de las Venas de Maná",
+        "descripcion": "un campo termal de basalto negro con fumarolas y terrazas donde brota agua mineral iridiscente en tonos oro y carmesí",
+        "foto": "https://files.evogb.win/CluDrk.jpg",
+        "mensajes": {
+            "exito": "Canalizaste los vapores iridiscentes de las pozas termales y embotellaste agua de maná mineral, una medicina milagrosa cotizada por nobles y reyes.",
+            "derrota_menor": "Un chorro de vapor sulfuroso a presión te quemó las piernas mientras recolectabas las costras minerales; sobreviviste con botín pero con un severo dolor dérmico.",
+            "emboscada": "¡Un géiser geotérmico sobrecargado reventó directamente bajo tus pies! La onda de choque ardiente y los minerales hirvientes destrozaron tu equipo por completo."
+        }
+    },
+    {
+        "id": 61,
+        "bioma": "Vestigios del Antiguo Mundo",
+        "nombre": "⚙️ Valle del Coloso Mecánico Ancestral",
+        "descripcion": "un valle verde donde reposa el torso oxidado de una máquina humanoide colosal con cascadas brotando de su pecho abierto",
+        "foto": "https://files.evogb.win/eyZwxy.jpg",
+        "mensajes": {
+            "exito": "Te adentraste en la cavidad del coloso metálico desconectando bobinas de energía ancestral intactas, ganando componentes de tecnología divina muy valiosos.",
+            "derrota_menor": "Un engranaje oxidado se desprendió del torso machacando tu hombro; lograste zafarte con tu palanca arrastrando chatarra militar de valor inmenso.",
+            "emboscada": "¡Los sistemas de defensa automáticos del coloso emitieron un pulso sonoro aniquilador! Quedaste sordo y fuiste acribillado por metralla antigua perdiendo todo."
+        }
+    },
+    {
+        "id": 62,
+        "bioma": "Vestigios del Antiguo Mundo",
+        "nombre": "🏚️ Ruinas de la Civilización Olvidada",
+        "descripcion": "autopistas elevadas de hormigón fracturado invadidas por vegetación y atravesadas por colosales cristales de amatista púrpura",
+        "foto": "https://files.evogb.win/vjANoj.jpg",
+        "mensajes": {
+            "exito": "Excavaste entre los restos de hormigón y amatista descubriendo microcircuitos dorados y reliquias de la era anterior a la magia en perfecto estado.",
+            "derrota_menor": "Una losa de cemento colapsó sobre tu pierna durante la excavación; sangrando y fatigado, rescataste chips arcanos antes de que el derrumbe continuara.",
+            "emboscada": "¡Bestias mutantes que anidaban en el túnel subterráneo te tendieron una emboscada en la penumbra! Sus garras desgarraron tu carne y escapaste a rastras sin botín."
+        }
+    },
+    {
+        "id": 63,
+        "bioma": "Vestigios del Antiguo Mundo",
+        "nombre": "🕯️ Altar de la Invocación de Otro Mundo",
+        "descripcion": "una sala abovedada anegada con una plataforma circular de piedra, canales de mercurio fosforescente, velas y cadenas oxidadas",
+        "foto": "https://files.evogb.win/xY9VHq.jpg",
+        "mensajes": {
+            "exito": "Desentrañaste la runa de invocación interdimensional tomando el mercurio líquido estelar de los canales, un ingrediente alquímico que vale una fortuna.",
+            "derrota_menor": "El residuo mágico del círculo de invocación quemó tu sistema nervioso causándote dolor agudo; te aferraste a las cadenas y huiste con el botín arcano.",
+            "emboscada": "¡Una entidad del plano exterior fue llamada involuntariamente por el altar desgarrando la realidad! Tu mente casi enloquece y saliste expulsado moribundo."
+        }
+    },
+    {
+        "id": 64,
+        "bioma": "Vestigios del Antiguo Mundo",
+        "nombre": "📚 Archivo Akáshico de Tablas de Obsidiana",
+        "descripcion": "un lago subterráneo poblado por hileras de altas láminas de vidrio volcánico negro con inscripciones microscópicas en cian brillante",
+        "foto": "https://files.evogb.win/QyJTZw.jpg",
+        "mensajes": {
+            "exito": "Trascendiste el conocimiento prohibido leyendo las tablas de obsidiana, calcando secretos arcanos milenarios que el Gremio de Magos pagó con oro y honores.",
+            "derrota_menor": "La sobrecarga mental de las inscripciones akáshicas te provocó vómitos de sangre y migraña ciega; lograste arrancar una pequeña tablilla antes de colapsar.",
+            "emboscada": "¡El agua del lago se agitó liberando centinelas de vidrio negro que empalaron tus defensas! Apenas lograste huir flotando en la oscuridad sin nada en tus manos."
+        }
+    },
+    {
+        "id": 65,
+        "bioma": "Vestigios del Antiguo Mundo",
+        "nombre": "🚂 Viaducto del Expreso Astral",
+        "descripcion": "un viaducto de ferrocarril que surge del mar y termina en el aire, continuando en rieles espectrales de luz azul hacia la niebla crepuscular",
+        "foto": "https://files.evogb.win/1UAxA6.jpg",
+        "mensajes": {
+            "exito": "Esperaste el paso del tren fantasmal al borde del viaducto y aseguraste la valija de un pasajero astral repleta de monedas interdimensionales.",
+            "derrota_menor": "La estela de velocidad del tren astral te arrojó contra las vías de piedra; magullado y sin aliento, rescataste un reloj de bolsillo bañado en oro cósmico.",
+            "emboscada": "¡El silbato espectral del tren reventó tus tímpanos y una sombra del andén te empujó al mar tempestuoso! Las olas te azotaron sin piedad dejándote al borde de ahogarte."
+        }
+    },
+    {
+        "id": 66,
+        "bioma": "Dominios de Calamidades y Raids",
+        "nombre": "🌊 Fosa Oceánica del Tajo Divino",
+        "descripcion": "un abismo de una milla de ancho hendido en el océano donde dos murallas verticales de agua caen rugiendo al fondo marino descubierto",
+        "foto": "https://files.evogb.win/IeDP9Y.jpg",
+        "mensajes": {
+            "exito": "Descendiste por las cataratas eternas de la hendidura oceánica recogiendo perlas del fondo marino expuesto y tesoros de naufragios antes inaccesibles.",
+            "derrota_menor": "La presión del viento y la pulverización del agua te estrellaron contra la muralla líquida; ascendiste asfixiado y sangrante pero con cofres marinos.",
+            "emboscada": "¡El corte divino comenzó a cerrarse momentáneamente por un desequilibrio de maná! Millones de toneladas de agua cayeron sobre ti triturando tu armadura por completo."
+        }
+    },
+    {
+        "id": 67,
+        "bioma": "Dominios de Calamidades y Raids",
+        "nombre": "🗡️ Valle de la Espada Colosal Caída",
+        "descripcion": "un desfiladero rocoso atravesado por una espada titánica de 300 metros clavada en la tierra, cubierta de óxido, nidos y agua de lluvia",
+        "foto": "https://files.evogb.win/UlLyIJ.jpg",
+        "mensajes": {
+            "exito": "Escalaste la empuñadura ciclópea de la espada milenaria y extrajiste la gema de poder incrustada en su pomo, un trofeo de proporciones mitológicas.",
+            "derrota_menor": "Un desprendimiento de óxido y piedra te hizo resbalar cientos de metros por la hoja; te sujetaste milagrosamente de una enredadera adolorido pero con gemas.",
+            "emboscada": "¡Bandadas de grifos carroñeros que anidaban en la guarda de la espada atacaron en picada desgarrando tu carne! Caíste al fondo del valle gravemente mutilado."
+        }
+    },
+    {
+        "id": 68,
+        "bioma": "Dominios de Calamidades y Raids",
+        "nombre": "🐍 Claro de la Maldición de la Gorgona",
+        "descripcion": "un claro húmedo y siniestro repleto de estatuas de caballeros de piedra caliza capturados en gestos de terror bajo el musgo y las hiedras",
+        "foto": "https://files.evogb.win/3xfETS.jpg",
+        "mensajes": {
+            "exito": "Usando un espejo de plata bruñida burlaste la mirada letal de la gorgona y saqueaste el oro y armas encantadas de los caballeros petrificados.",
+            "derrota_menor": "La mirada petrificante te rozó convirtiendo tu brazo izquierdo en granito sólido temporalmente; huiste con las reliquias antes de la transformación total.",
+            "emboscada": "¡El silbido de decenas de serpientes te rodeó antes de que pudieras esquivar los ojos de la gorgona! Tu cuerpo se convirtió parcialmente en piedra dejándote indefenso y moribundo."
+        }
+    },
+    {
+        "id": 69,
+        "bioma": "Dominios de Calamidades y Raids",
+        "nombre": "🩸 Laguna Carmesí del Demonio Primordial",
+        "descripcion": "un lago mineral de agua color sangre poblado por colosales flores de loto de piedra blanca y hueso que despiden vapor gélido",
+        "foto": "https://files.evogb.win/0UYab3.jpg",
+        "mensajes": {
+            "exito": "Navegaste por las aguas de sangre sin ser contaminado, cosechando los pétalos óseos del loto blanco, el reactivo más puro para el elixir de inmortalidad.",
+            "derrota_menor": "El vapor cáustico de la laguna carmesí quemó tus pulmones y la piel de tu rostro; tosiendo sangre lograste subir a la orilla con los cálices de hueso.",
+            "emboscada": "¡Tentáculos de miasma infernal surgieron del fondo del lago arrastrándote hacia las profundidades rojas! Lograste zafarte perdiendo tus armas y al borde del ahogo."
+        }
+    },
+    {
+        "id": 70,
+        "bioma": "Dominios de Calamidades y Raids",
+        "nombre": "🧭 Observatorio del Astrolabio del Fin de los Tiempos",
+        "descripcion": "un monumental artefacto de anillos de bronce y ruedas dentadas emplazado en un pico glaciar donde aros celestes giran sin descanso",
+        "foto": "https://files.evogb.win/pHfXmv.jpg",
+        "mensajes": {
+            "exito": "Calibraste los anillos de bronce del astrolabio cósmico revelando la constelación de la fortuna y asegurando un orbe de profecía dorada intacto.",
+            "derrota_menor": "Uno de los gigantescos engranajes atrapó tu capa y casi tritura tu torso; la rajaste a tiempo sufriendo moretones y desgarros, pero salvando las cartas estelares.",
+            "emboscada": "¡Una paradoja temporal activada por el astrolabio envejeció y debilitó tu musculatura de golpe! Tu visión se nubló y caíste desplomado sobre la nieve glacial."
+        }
+    },
+    {
+        "id": 71,
+        "bioma": "Agricultura Fantástica y Alquimia",
+        "nombre": "🌿 Invernadero Imperial de Botánica Arcana",
+        "descripcion": "un vaporoso invernadero de arquitectura victoriana con macetas de mandrágoras nudosas y lirios lunares azul pálido resplandecientes",
+        "foto": "https://files.evogb.win/BGQeGY.jpg",
+        "mensajes": {
+            "exito": "Cosechaste mandrágoras durmientes y lirios lunares sin despertar a los guardianes del jardín real, vendiendo las raíces botánicas a boticarios ilustres.",
+            "derrota_menor": "Una mandrágora emitió un chillido sordo al arrancarla que te reventó los oídos; sangrando de la nariz y mareado, metiste la raíz en tu saco y huiste.",
+            "emboscada": "¡Polen alucinógeno de esporas venenosas inundó el invernadero asfixiándote en un trance de delirio y convulsiones! Apenas sobreviviste gateando por el cristal roto."
+        }
+    },
+    {
+        "id": 72,
+        "bioma": "Agricultura Fantástica y Alquimia",
+        "nombre": "🌾 Terrazas Agrícolas de Rocío Estelar",
+        "descripcion": "bancales de piedra serpenteantes en la montaña con arrozales repletos de plancton bioluminiscente dorado y estelas de luciérnagas",
+        "foto": "https://files.evogb.win/0HEyt9.jpg",
+        "mensajes": {
+            "exito": "Segaste arroz dorado infundido con rocío de estrellas y atrapaste luciérnagas gigantes de luz permanente, recibiendo abundante pago de los campesinos.",
+            "derrota_menor": "Caíste desde una de las terrazas de piedra sobre el barro espeso de la siguiente; saliste enlodado, dolorido y con una pierna torcida pero con tus sacos llenos.",
+            "emboscada": "¡Caimanes de lodo mágico emboscaron tu paso entre los arrozales arrastrándote al fondo fangoso! Lograste clavar tu machete y huir con tu ropa desgarrada y sin botín."
+        }
+    },
+    {
+        "id": 73,
+        "bioma": "Agricultura Fantástica y Alquimia",
+        "nombre": "🍎 Huerto de los Frutos de Ámbar y Rubí",
+        "descripcion": "árboles de huerto retorcidos cargados de frutos carnosos que al madurar se abren mostrando gajos cristalinos de rubí y almíbar ambarino",
+        "foto": "https://files.evogb.win/LBf2kZ.jpg",
+        "mensajes": {
+            "exito": "Recolectaste con cuidado las manzanas cristalinas de pulpa de rubí y néctar de ámbar, manjares legendarios que deleitan a los monarcas del imperio.",
+            "derrota_menor": "Avispas de cristal del huerto te aguijonearon la cara y las manos; sufriendo un ardor abrasador, lograste proteger tu cesta de frutas intacta.",
+            "emboscada": "¡El enjambre entero de avispas gigantes de ámbar atacó tu cuerpo inyectando toxinas paralizantes! Caíste inconsciente en el huerto y fuiste saqueado en el suelo."
+        }
+    },
+    {
+        "id": 74,
+        "bioma": "Agricultura Fantástica y Alquimia",
+        "nombre": "♨️ Onsen Secreto de la Gruta de Cuarzo",
+        "descripcion": "una terma natural rodeada de cantos rodados y geodas gigantes de cuarzo rosa en bruto con linternas flotantes y nieve entre bambúes",
+        "foto": "https://files.evogb.win/rBJtQh.jpg",
+        "mensajes": {
+            "exito": "Te sumergiste en las aguas sagradas del onsen de cuarzo restaurando tu vigor y encontrando gemas de cuarzo rosa arrastradas por la corriente termal.",
+            "derrota_menor": "Resbalaste en las piedras pulidas del baño golpeándote brutalmente la barbilla; algo conmocionado, pudiste recoger unas piedras preciosas del fondo tibio.",
+            "emboscada": "¡Espíritus traviesos del agua y bestias de la nieve asaltaron la gruta robando tu ropa y armadura! Tuviste que salir tiritando a la ventisca sin una sola moneda."
+        }
+    },
+    {
+        "id": 75,
+        "bioma": "Agricultura Fantástica y Alquimia",
+        "nombre": "💨 Molino de Corrientes de Viento Feérico",
+        "descripcion": "un molino pastoral de piedra y madera sobre una colina cuyas aspas giran trazando espirales en corrientes doradas y verdes de polen feérico",
+        "foto": "https://files.evogb.win/YI0e2c.jpg",
+        "mensajes": {
+            "exito": "Operaste los mecanismos del molino místico moliendo trigo encantado de polvo feérico, obteniendo costales de harina mágica cotizada en todo el reino.",
+            "derrota_menor": "Una de las aspas en movimiento te golpeó en la espalda arrojándote contra un fardo de heno; magullado de pies a cabeza, salvaste una bolsa de harina dorada.",
+            "emboscada": "¡Las corrientes de viento feérico se desmadraron en una tempestad salvaje que arrancó el tejado y te arrojó colina abajo! Quedaste maltrecho y sin pertenencias."
+        }
+    },
+    {
+        "id": 76,
+        "bioma": "Reinos Celestiales y Entre Mundos",
+        "nombre": "🪞 Salar del Espejo de la Reencarnación",
+        "descripcion": "una lámina de agua límpida sobre sal blanca infinita con columnas de mármol y cortinas de seda blanca que funden el cielo y la tierra",
+        "foto": "https://files.evogb.win/kaCjaI.jpg",
+        "mensajes": {
+            "exito": "Tuviste una audiencia con la Diosa de la Reencarnación sobre el espejo de agua infinita, recibiendo su bendición divina y dones sagrados de otro mundo.",
+            "derrota_menor": "El fulgor celestial del plano de las almas te encandiló y quemó tu energía espiritual; caíste de rodillas en el agua salada pero conservaste el favor divino.",
+            "emboscada": "¡El juicio divino encontró tus pecados demasiado pesados y un rayo del juicio te pulverizó! Fuiste devuelto a la realidad magullado, debilitado y en bancarrota."
+        }
+    },
+    {
+        "id": 77,
+        "bioma": "Reinos Celestiales y Entre Mundos",
+        "nombre": "🏛️ Peldaños de Mármol del Ascenso Divino",
+        "descripcion": "una interminable escalinata de mármol blanco suspendida en el vacío que sube desde los riscos montañosos directamente al mar de nubes celestes",
+        "foto": "https://files.evogb.win/KGpWBE.jpg",
+        "mensajes": {
+            "exito": "Subiste los infinitos peldaños de mármol desafiando la falta de aire, alcanzando una terraza celestial con cofres de plata y néctar de los dioses.",
+            "derrota_menor": "Resbalaste por los escalones congelados cayendo docenas de metros hasta un descansillo; con esguinces en ambos tobillos, salvaste un fragmento de mármol sagrado.",
+            "emboscada": "¡Una ventisca de aire enrarecido y ángeles guardianes te expulsaron de la escalera precipitándote hacia las cumbres! Caíste malherido en un nevero sin tesoros."
+        }
+    },
+    {
+        "id": 78,
+        "bioma": "Reinos Celestiales y Entre Mundos",
+        "nombre": "🌌 Santuario del Árbol del Destino y la Aurora",
+        "descripcion": "un monumental árbol petrificado de color marfil en un desierto de arena negra volcánica bajo inmensas cortinas de aurora boreal violeta y verde",
+        "foto": "https://files.evogb.win/9mhPR9.jpg",
+        "mensajes": {
+            "exito": "Tocaste los hilos de seda plateada del árbol del destino desentrañando tu futuro venturoso y cosechando polvo de aurora pura de inconmensurable valor.",
+            "derrota_menor": "Un destello violento de la aurora boreal sobrecargó tus sentidos dejándote aturdido y sin visión temporal, pero con un puñado de hilos del destino en tu mano.",
+            "emboscada": "¡La hebra del destino te mostró tu fin supremo provocando un colapso psíquico devastador! Caíste en la arena negra convulsionando y sin fuerzas para continuar."
+        }
+    },
+    {
+        "id": 79,
+        "bioma": "Reinos Celestiales y Entre Mundos",
+        "nombre": "🚪 Costa de los Portales Dimensionales",
+        "descripcion": "una solitaria playa en la bruma crepuscular donde marcos de puertas de madera y hierro revelan desiertos soleados y lejanas dimensiones",
+        "foto": "https://files.evogb.win/WDz1h3.jpg",
+        "mensajes": {
+            "exito": "Cruzaste con audacia el umbral de una puerta dimensional hacia un oasis lejano, trayendo reliquias de otro universo antes de que el portal se cerrara.",
+            "derrota_menor": "El umbral del portal se desestabilizó al pasar atrapando tu pierna en otra dimensión; tiraste con fuerza y lograste zafarte con laceraciones y tu botín.",
+            "emboscada": "¡Un vórtice de anomalía gravitacional colapsó la puerta mientras la cruzabas! La onda de choque planar desgarró tu carne arrojándote despojado a las olas frías."
+        }
+    },
+    {
+        "id": 80,
+        "bioma": "Reinos Celestiales y Entre Mundos",
+        "nombre": "🌌 Catarata del Fin del Continente Isekai",
+        "descripcion": "el precipicio final del mundo donde el mar cae al vacío sin fin de un cielo nocturno estrellado bajo la mirada de la luna creciente",
+        "foto": "https://files.evogb.win/IrmGW3.jpg",
+        "mensajes": {
+            "exito": "Llegaste al borde absoluto de la creación donde el mar cae a las estrellas, pescando cometas menores y fragmentos estelares con una red encantada invencible.",
+            "derrota_menor": "La turbulencia del abismo infinito casi te arrastra al vacío estrellado; te sujetaste a un risco con dedos sangrantes salvando una piedra lunar en tu cinturón.",
+            "emboscada": "¡Una marejada colosal te empujó al borde del abismo cósmico! Quedaste suspendido en el vacío sufriendo los rigores del espacio estelar antes de lograr escalar de milagro."
+        }
+    },
+    {
+        "id": 81,
+        "bioma": "Horizontes Celestes y Alta Magia",
+        "nombre": "🌅 Acantilados de los Anillos Planetarios",
+        "descripcion": "imponentes acantilados de tiza blanca frente a un océano turquesa coronados por un colosal anillo planetario de cristales de hielo brillante",
+        "foto": "",
+        "mensajes": {
+            "exito": "Contemplaste la refracción del anillo planetario desde la cima de los acantilados de tiza, recolectando polvo de diamante celeste puro que desciende con la brisa marina.",
+            "derrota_menor": "El viento cortante del océano casi te empuja hacia el rompiente de las olas; resbalaste por la tiza blanca, magullado pero con esquirlas de hielo cósmico en tu morral.",
+            "emboscada": "¡Un colapso gravitacional menor de los fragmentos del anillo planetario desató una lluvia de meteoritos de hielo! Fuiste acribillado contra las rocas quedando malherido."
+        }
+    },
+    {
+        "id": 82,
+        "bioma": "Horizontes Celestes y Alta Magia",
+        "nombre": "🌌 El Estuario de la Vía Láctea",
+        "descripcion": "un sereno valle alpino donde un río de luz estelar líquida fluye entre nenúfares y asciende desafiando la gravedad directo hacia las estrellas",
+        "foto": "",
+        "mensajes": {
+            "exito": "Navegaste por la corriente de luz estelar ascendente hasta el umbral del cosmos, embotellando rocío de la Vía Láctea y obteniendo bendiciones astrales invaluables.",
+            "derrota_menor": "La corriente invertida del río casi te arrastra al vacío del firmamento; lograste sujetarte de las raíces de un sauce alpino saliendo empapado de luz y exhausto.",
+            "emboscada": "¡Peces de luz estelar depredadores saltaron de la corriente luminosa rodeando tu bote con descargas cósmicas! Caíste al lecho rocoso sin equipo y aturdido."
+        }
+    },
+    {
+        "id": 83,
+        "bioma": "Horizontes Celestes y Alta Magia",
+        "nombre": "🌙 Fiordo de las Lunas Gemelas",
+        "descripcion": "un fiordo de aguas turquesa en calma donde esferas de agua y piedras flotan suspendidas en el aire bajo dos lunas gigantescas, una blanca y otra rosa",
+        "foto": "",
+        "mensajes": {
+            "exito": "Caminaste entre las esferas de agua levitante bajo el fulgor de las dos lunas, extrayendo perlas de gravedad cero que los eruditos arcanos pagan con lingotes de oro.",
+            "derrota_menor": "La marea gravitatoria fluctuó de golpe dejándote caer pesadamente sobre los cantos rodados; dolorido de las articulaciones, salvaste una piedra lunar flotante.",
+            "emboscada": "¡Las mareas de las lunas gemelas entraron en conjunción desatando un torbellino aéreo que estrelló tu cuerpo contra los fiordos rocosos! Apenas pudiste arrastrarte a la orilla."
+        }
+    },
+    {
+        "id": 84,
+        "bioma": "Horizontes Celestes y Alta Magia",
+        "nombre": "🌈 Cañón de las Cataratas Prismáticas",
+        "descripcion": "un cañón de caliza blanca donde múltiples cascadas cargadas de minerales de ópalo refractan la luz del sol en cintas sedosas de arcoíris pastel",
+        "foto": "",
+        "mensajes": {
+            "exito": "Atravesaste la niebla iridiscente de las cataratas prismáticas recogiendo sedimentos de ópalo puro con una brillantez multicolor codiciada por todos los gremios.",
+            "derrota_menor": "La fuerza del torrente prismático te resbaló por una cornisa de caliza húmeda; herido en los brazos y tosiendo agua mineral, aseguraste un puñado de ópalos preciosos.",
+            "emboscada": "¡Un guardián elemental de ópalo emergió del fondo de la poza desatando un estallido de luz cegadora que quemó tus ojos! Huiste a ciegas y perdiste tu equipo en el agua."
+        }
+    },
+    {
+        "id": 85,
+        "bioma": "Flora Sublime y Jardines de Maná",
+        "nombre": "🎐 Pérgola de las Glicinas de Cristal",
+        "descripcion": "una arcada de piedra blanca sobre un estanque de carpas koi cubierta por cascadas de glicinas hechas de cristal de zafiro y amatista que tintinean al viento",
+        "foto": "",
+        "mensajes": {
+            "exito": "Escuchaste la melodía armónica de las glicinas de cristal sin romper ninguna flor, podando racimos de zafiro musical que vendiste por una pequeña fortuna imperial.",
+            "derrota_menor": "Una ráfaga de viento hizo chocar las ramas de cristal provocando una lluvia de astillas afiladas que tajaron tus hombros; escapaste vendado pero con flores de amatista.",
+            "emboscada": "¡La resonancia acústica del cristal alcanzó una frecuencia destructiva reventando en miles de esquirlas que desgarraron tu armadura! Caíste ensangrentado en el estanque."
+        }
+    },
+    {
+        "id": 86,
+        "bioma": "Flora Sublime y Jardines de Maná",
+        "nombre": "🪷 Valle de los Lotos de Seda Flotantes",
+        "descripcion": "un brumoso valle verde donde colosales flores de loto de color rosa perla y oro flotan suavemente en el aire sostenidas por corrientes termales de maná",
+        "foto": "",
+        "mensajes": {
+            "exito": "Saltaste con ligereza sobre las corrientes de maná cosechando los filamentos de seda dorada de los lotos flotantes, un tejido divino reservado para mantos reales.",
+            "derrota_menor": "Una corriente descendente te hizo caer desde la altura de un loto sobre un matorral espinoso; adolorido y con arañazos profundos, conservaste la seda etérea en tu bolsa.",
+            "emboscada": "¡Polen hipnótico de loto primordial te envolvió en un letargo profundo mientras criaturas del valle saqueaban tus pertenencias! Despertaste despojado y sin fuerzas."
+        }
+    },
+    {
+        "id": 87,
+        "bioma": "Flora Sublime y Jardines de Maná",
+        "nombre": "🏮 Isla de los Sauces de Luz de Luna",
+        "descripcion": "un islote en un lago de aguas negras presidido por un sauce anciano cuyas ramas colgantes son hebras bioluminiscentes de plata y cian que rozan el agua",
+        "foto": "",
+        "mensajes": {
+            "exito": "Trenzas ramas plateadas del sauce de luz de luna cosechando fibra óptica natural cargada de maná curativo de altísima pureza y gran cotización.",
+            "derrota_menor": "Una descarga de estática fría de las ramas cian adormeció tus manos haciéndote trastabillar en el fango; helado y temblando, lograste salir con hebras resplandecientes.",
+            "emboscada": "¡Las raíces del sauce acuático despertaron enrollándose en tus tobillos y arrastrándote al lago gélido! Luchaste con desesperación para liberarte antes de ahogarte."
+        }
+    },
+    {
+        "id": 88,
+        "bioma": "Flora Sublime y Jardines de Maná",
+        "nombre": "🌹 Desierto Florido de Rosas de Cuarzo",
+        "descripcion": "dunas ondulantes de arena color lavanda que tras una lluvia mágica florecen con millones de rosas minerales de cuarzo rosa y selenita translúcida",
+        "foto": "",
+        "mensajes": {
+            "exito": "Recolectaste las rosas de cuarzo más perfectas antes de que el sol las cristalizara para siempre, obteniendo gemas orgánicas de colección aclamadas por la corte.",
+            "derrota_menor": "Una tormenta de arena violácea te azotó mientras desenterrabas las rosas minerales, lastimando tus ojos y piel, pero salvaste un canasto lleno de flores cristalinas.",
+            "emboscada": "¡Escarabajos acorazados de selenita emergieron de las dunas atacando en enjambre con mandíbulas de piedra! Sufriste cortes severos y perdiste tu equipo en la estampida."
+        }
+    },
+    {
+        "id": 89,
+        "bioma": "Geología Imposible y Santuarios",
+        "nombre": "💎 Gruta de las Columnas de Ópalo",
+        "descripcion": "una caverna marina de columnas basálticas hexagonales de ópalo blanco que destellan fuego esmeralda, magenta y azul eléctrico bajo el sol poniente",
+        "foto": "",
+        "mensajes": {
+            "exito": "Extraes prismas hexagonales de ópalo precioso en la marea baja, esquivando las olas y ganando las joyas de refracción más codiciadas de la costa.",
+            "derrota_menor": "Una ola inesperada te estrelló contra una columna de ópalo fracturada; saliste del agua con la frente sangrante y moretones, pero con una gema ardiente en el puño.",
+            "emboscada": "¡Sirenas de coral negro custodiaban las columnas y desataron un canto disonante que destruyó tu equilibrio! Fuiste arrastrado a la fosa marina perdiendo tus armas."
+        }
+    },
+    {
+        "id": 90,
+        "bioma": "Geología Imposible y Santuarios",
+        "nombre": "❄️ Glaciar de las Auroras Atrapadas",
+        "descripcion": "una cueva subglacial de hielo azul transparente de tres metros de grosor en cuyo interior cintas de aurora boreal verde y oro quedaron congeladas para siempre",
+        "foto": "",
+        "mensajes": {
+            "exito": "Picaste con cuidado bloques de hielo de aurora intactos, preservando la luz boreal en frío mágico para venderlos a los archimagos de la capital por una fortuna.",
+            "derrota_menor": "Una grieta súbita en el glaciar atrapó tu pierna en un frío desgarrador; usando tu pico de hielo pudiste zafarte con hipotermia moderada pero con fragmentos boreales.",
+            "emboscada": "¡Un derrumbe de estalactitas de hielo macizo colapsó el techo de la caverna sobre ti! Quedaste sepultado bajo el hielo milenario y apenas lograste cavar para salvar tu vida."
+        }
+    },
+    {
+        "id": 91,
+        "bioma": "Geología Imposible y Santuarios",
+        "nombre": "🦪 Archipiélago de Nácar y Perlas Gigantes",
+        "descripcion": "un banco de arena tropical compuesto enteramente de nácar iridiscente donde perlas gigantescas del tamaño de rocas descansan entre las olas turquesas",
+        "foto": "",
+        "mensajes": {
+            "exito": "Maniobraste entre las olas del archipiélago y extrajiste perlas gigantes de tono blanco y rosa nacarado, asegurando una riqueza digna de la corona imperial.",
+            "derrota_menor": "El peso descomunal de una perla casi aplasta tu bote en la rompiente; adolorido de los brazos y con el casco rajado, lograste remolcar la joya a la costa.",
+            "emboscada": "¡Ostras colosales carnívoras cerraron sus valvas de nácar aprisionando tu brazo con fuerza descomunal! Tuviste que usar dinamita mágica para escapar desangrándote."
+        }
+    },
+    {
+        "id": 92,
+        "bioma": "Geología Imposible y Santuarios",
+        "nombre": "⛰️ Cumbres de las Cintas de Seda Celestial",
+        "descripcion": "agujas kársticas de piedra caliza blanca rodeadas de cerezos en flor donde corrientes de niebla de maná ondean como lazos de seda cian y dorada entre las cumbres",
+        "foto": "",
+        "mensajes": {
+            "exito": "Escalaste las agujas de piedra blanca y atrapaste hebras de niebla de seda celestial tejidas por el viento, obteniendo material para túnicas mágicas invulnerables.",
+            "derrota_menor": "Una ráfaga de aire fino en la cima te hizo perder el equilibrio quedando colgado de una cuerda; con manos raspadas y sin aliento, aseguraste el botín de seda.",
+            "emboscada": "¡Águilas de tormenta celestial atacaron tu posición en la cornisa arrojándote al abismo! La niebla amortiguó tu caída por puro milagro dejándote destrozado y sin equipo."
+        }
+    },
+    {
+        "id": 93,
+        "bioma": "Arquitectura Élfica y Acústica",
+        "nombre": "🎶 Santuario de las Arpas Eólicas",
+        "descripcion": "pabellones de mármol blanco y madera de plata sobre un acantilado marino unidos por cientos de cuerdas doradas de arpa que vibran con ondas de luz acústica",
+        "foto": "",
+        "mensajes": {
+            "exito": "Afinaste las arpas de luz del santuario eólico desatando una sinfonía celestial que apaciguó a los espíritus del mar, recibiendo gemas de resonancia armónica dorada.",
+            "derrota_menor": "La vibración sónica de una cuerda dorada te golpeó el tímpano haciéndote sangrar del oído; mareado pero firme, guardaste las cuerdas de luz en tu estuche.",
+            "emboscada": "¡Un acorde de disonancia destructiva reventó las arpas arrojando una onda de choque ultrasónica que pulverizó tus defensas! Caíste inconsciente en el pabellón."
+        }
+    },
+    {
+        "id": 94,
+        "bioma": "Arquitectura Élfica y Acústica",
+        "nombre": "🏰 Pabellón Imperial de Agua Viva",
+        "descripcion": "un palacio majestuoso en un claro del bosque cuyas columnas en espiral, arcos ojivales y cúpulas están esculpidos enteramente de agua líquida en flujo constante",
+        "foto": "",
+        "mensajes": {
+            "exito": "Recorriste los salones de agua viva sin mojar tus ropajes gracias a la pureza de tu magia, extrayendo el corazón hidro-arcano del salón del trono.",
+            "derrota_menor": "Un arco de agua viva perdió cohesión dejándote caer toneladas de agua encima; empapado, tosiendo y con golpes en el pecho, rescataste cálices de cristal líquido.",
+            "emboscada": "¡El agua viva del palacio se convirtió en una trampa de remolinos asfixiantes que succionaron tu oxígeno! Tuviste que desgarrar tu cota de malla para no ahogarte."
+        }
+    },
+    {
+        "id": 95,
+        "bioma": "Arquitectura Élfica y Acústica",
+        "nombre": "🌉 Puente del Iris Celeste",
+        "descripcion": "un esbelto puente arqueado de cristal de arcoíris y filigrana de oro blanco que une dos picos montañosos florecidos sobre un infinito mar de nubes de atardecer",
+        "foto": "",
+        "mensajes": {
+            "exito": "Cruzaste el puente del iris al atardecer bajo un cielo encendido en oro y violeta, descolgando linternas de cristal arcoíris repletas de esencias divinas.",
+            "derrota_menor": "El arco de cristal resbaladizo te hizo trastabillar al borde del vacío; te sostuviste de la barandilla de oro con una mano adolorida pero con gemas en el bolsillo.",
+            "emboscada": "¡Una turbulencia sobre el mar de nubes desató vientos huracanados que rompieron una sección del puente! Caíste al abismo de nubes quedando herido de gravedad."
+        }
+    },
+    {
+        "id": 96,
+        "bioma": "Arquitectura Élfica y Acústica",
+        "nombre": "📜 Jardín Hundido de los Pergaminos de Luz",
+        "descripcion": "un patio circular de alabastro blanco y canales de agua límpida donde tablas de cristal dorado y pergaminos de luz orbitan lentamente un reloj de sol ancestral",
+        "foto": "",
+        "mensajes": {
+            "exito": "Descifraste la órbita de los pergaminos de luz sin perturbar el reloj de sol, copiando fórmulas de magia sublime que los archimagos premiaron con montones de oro.",
+            "derrota_menor": "Un pergamino ardiente de luz te quemó las manos al intentar atraparlo en pleno vuelo; con ampollas graves pero satisfecho, conservaste las tablas de cristal dorado.",
+            "emboscada": "¡Los centinelas de alabastro del jardín despertaron disparando rayos de luz concentrada que atravesaron tu escudo! Saliste huyendo moribundo y con las manos vacías."
+        }
+    },
+    {
+        "id": 97,
+        "bioma": "Noches Encantadas y Sinfonías Lumínicas",
+        "nombre": "🪼 Bahía de las Medusas Astrales",
+        "descripcion": "una plácida bahía nocturna donde medusas bioluminiscentes de luz estelar violeta y cian salen del agua flotando y nadando grácilmente por el aire de la playa",
+        "foto": "",
+        "mensajes": {
+            "exito": "Danzaste en la playa entre las medusas del cielo recolectando el néctar lumínico que despiden sus tentáculos flotantes, un reactivo de ensueño para elixires celestiales.",
+            "derrota_menor": "El roce de un tentáculo astral te produjo una parálisis dolorosa pero pasajera; arrastrándote por la arena húmeda, lograste guardar el frasco de luz estelar.",
+            "emboscada": "¡Una marejada nocturna expulsó cientos de medusas gigantes que rodearon la playa con descargas eléctricas! Tu cuerpo colapsó convulsionando en la marea baja."
+        }
+    },
+    {
+        "id": 98,
+        "bioma": "Noches Encantadas y Sinfonías Lumínicas",
+        "nombre": "⭐ Lago de los Farolillos de Estrella Caída",
+        "descripcion": "un lago alpino rodeado de pinos nevados donde miles de fragmentos de estrella dorados flotan sobre el agua tibia emitiendo vapor brillante y reflejos dorados",
+        "foto": "",
+        "mensajes": {
+            "exito": "Pescaste fragmentos de estrella caída flotantes en las aguas tibias del lago, asegurando núcleos estelares genuinos que arden con calor y magia inagotable.",
+            "derrota_menor": "El choque térmico entre el agua tibia y la nieve congeló tus ropajes mientras extraías una estrella; con temblores e hipotermia, salvaste el núcleo de oro caliente.",
+            "emboscada": "¡Un leviatán de las profundidades del lago emergió engullendo la estrella que sostenías y volcando tu barca! Tragaste agua helada y apenas pudiste nadar a la orilla."
+        }
+    },
+    {
+        "id": 99,
+        "bioma": "Noches Encantadas y Sinfonías Lumínicas",
+        "nombre": "✨ Valle de la Niebla de Oro Líquido",
+        "descripcion": "un idílico valle élfico donde antiguos acueductos emergen de una densa niebla matutina cargada de polvo de maná dorado que convierte el aire en oro líquido resplandeciente",
+        "foto": "",
+        "mensajes": {
+            "exito": "Inhalaste el aire purificador del valle al amanecer y condensaste la niebla de oro líquido en frascos de cristal, obteniendo el oro alquímico más puro del continente.",
+            "derrota_menor": "La densidad de maná dorado te provocó vértigo y sangrado por la nariz al sobrecargar tus reservas mágicas; tambaleante pero triunfante, aseguraste tu botín de oro.",
+            "emboscada": "¡Espíritus dorados territoriales levantaron un muro de luz incandescente que cegó tus ojos y quemó tu piel! Huiste rodando por la colina maltrecho y sin recompensa."
+        }
+    },
+    {
+        "id": 100,
+        "bioma": "Noches Encantadas y Sinfonías Lumínicas",
+        "nombre": "🌳 Sinfonía del Árbol de Cristal de Rocío",
+        "descripcion": "un monumental árbol de corteza plateada en un prado florido cuyas hojas son millones de gotas de rocío levitantes que refractan el amanecer en arcoíris infinitos",
+        "foto": "",
+        "mensajes": {
+            "exito": "Alcanzaste la cúspide de la exploración al sincronizarte con el Árbol del Rocío, recolectando la Gota Primordial del centenario, un tesoro legendario que corona tu leyenda aventurera.",
+            "derrota_menor": "La refracción de millones de prismas solares te quemó la retina momentáneamente mientras cosechabas el rocío sagrado; con lágrimas y ojos irritados, salvaste el cristal líquido.",
+            "emboscada": "¡El árbol liberó una onda armónica resonante que desintegró la gravedad a su alrededor arrojándote a cientos de metros! Caíste sobre el prado maltrecho pero con vida."
+        }
+    }
+]
